@@ -1,5 +1,21 @@
 {
  "items": {
+  "023961dbfa60ee16": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "EXIM Bank MD Vacancy 2026 \u2013 FSIB Invites Applications, Last Date 21 December",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/exim-bank-md-vacancy-2026-fsib-invites-applications-last-date-21-december/68426",
+   "vacancy_date": null
+  },
   "02ab141fe3c7b0bc": {
    "deadline_note": "",
    "first_seen": "2026-09-21",
@@ -404,6 +420,22 @@
    "url": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/11/Recruitment-notification-dated-14.11.2026.pdf",
    "vacancy_date": null
   },
+  "1223d3d8b393e52a": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "Union Bank CRO Recruitment 2026 | Chief Risk Officer Job Apply Online",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/union-bank-cro-recruitment-2026-chief-risk-officer-job-apply-online/68632",
+   "vacancy_date": null
+  },
   "14566d0a05b82bd5": {
    "deadline_note": "",
    "first_seen": "2026-09-01",
@@ -578,6 +610,22 @@
    "source_id": "cmrl",
    "source_name": "CMRL (Chennai)",
    "url": "https://chennaimetrorail.org/wp-content/uploads/2026/09/Media-wise-Ridership-details_Apr_2023-to-August_2026.pdf",
+   "vacancy_date": null
+  },
+  "16a3e545454c3c26": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "Oil India Limited Recruitment 2026: Consultant (Electrical Engineering) at Rajasthan Fields \u2013 Apply by 05 Dec",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/oil-india-limited-recruitment-2026-consultant-electrical-engineering-at-rajasthan-fields-apply-by-05-dec/68439",
    "vacancy_date": null
   },
   "170b90803b89b5fc": {
@@ -1056,26 +1104,6 @@
    "url": "https://cris.org.in/PDF/Project_Assistants/VC 30 2026 R 59 2026.pdf",
    "vacancy_date": null
   },
-  "32286b73b4a4d0f0": {
-   "deadline_note": "",
-   "first_seen": "2026-08-02",
-   "group": "Cross-check",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "2026-08-27",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": true,
-   "organisation": "PSU Connect - Jobs",
-   "post": "Railway Board Invites Applications for CEO Post in HMRDC on Deputation",
-   "scale": "",
-   "schedule": "",
-   "source_id": "psuconnect",
-   "source_name": "PSU Connect - Jobs",
-   "url": "https://www.psuconnect.in/Jobs/railway-board-invites-applications-for-ceo-post-in-hmrdc-on-deputation",
-   "vacancy_date": null
-  },
   "33377fb56b300fe9": {
    "deadline_note": "",
    "first_seen": "2026-08-07",
@@ -1448,6 +1476,22 @@
    "url": "https://www.psuconnect.in/Jobs/rvnl-deputation-vacancy-2026-agm-jgm-sr-dgm-civil-chandigarh",
    "vacancy_date": null
   },
+  "45252b64e0ef0bb9": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "Northern Railway Sports Quota Recruitment 2026-27 \u2013 21 Vacancies, Apply Online Till 30 December",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/northern-railway-sports-quota-recruitment-2026-27-21-vacancies/68428",
+   "vacancy_date": null
+  },
   "4594f9a41ce703ca": {
    "deadline_note": "",
    "first_seen": "2026-08-11",
@@ -1724,6 +1768,22 @@
    "url": "https://www.psuconnect.in/Jobs/rvnl-recruitment-2026-gm-agm-jgm-civil-posts-in-goa-on-deputation",
    "vacancy_date": null
   },
+  "529ffdca88a99ab1": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "SAIL Bhilai Steel Plant Director Vacancy 2026: Apply by Dec 21",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/sail-bhilai-steel-plant-director-vacancy-2026-apply-by-dec-21/68612",
+   "vacancy_date": null
+  },
   "52f7a76b915e6991": {
    "deadline_note": "",
    "first_seen": "2026-09-19",
@@ -1822,6 +1882,22 @@
    "source_id": "gmrc",
    "source_name": "GMRC (Ahmedabad, Surat)",
    "url": "https://www.gujaratmetrorail.com/careers/",
+   "vacancy_date": null
+  },
+  "598aa18cd7ce29aa": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "BEL Recruitment 2026: Medical Officer (E-II) Posts on Fixed Term Basis \u2013 Apply by 15 Dec",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/bel-recruitment-2026-medical-officer-eii-posts-on-fixed-term-basis-apply-by-15-dec/68432",
    "vacancy_date": null
   },
   "59d8752e160fe1c0": {
@@ -2248,22 +2324,6 @@
    "url": "https://chennaimetrorail.org/wp-content/uploads/2026/10/Media-wise-Ridership-details_Apr_2023-to-September_2026.pdf",
    "vacancy_date": null
   },
-  "69ecde61d78a41d3": {
-   "deadline_note": "",
-   "first_seen": "2026-08-02",
-   "group": "Railway PSU",
-   "issue_date": null,
-   "kind": "change",
-   "last_date": null,
-   "organisation": "MRVC",
-   "post": "Page content changed - no new document link found",
-   "scale": "",
-   "schedule": "",
-   "source_id": "mrvc",
-   "source_name": "MRVC",
-   "url": "https://mrvc.indianrailways.gov.in/",
-   "vacancy_date": null
-  },
   "6c80f5701be92ccb": {
    "deadline_note": "",
    "first_seen": "2026-08-07",
@@ -2426,6 +2486,22 @@
    "source_id": "gmrc",
    "source_name": "GMRC (Ahmedabad, Surat)",
    "url": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/09/Corrigendum-to-recruitment-notification-dt.-19.9.2026.pdf",
+   "vacancy_date": null
+  },
+  "73f601ade8c445ea": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Railway PSU",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "CRIS",
+   "post": "\u0915\u094d\u0930\u093f\u0938 \u0915\u093e\u0930\u094d\u092f\u093e\u0932\u092f, \u0928\u0908 \u0926\u093f\u0932\u094d\u0932\u0940 \u0915\u0947 \u0908\u092a\u0940\u090f\u0938 \u0938\u092e\u0942\u0939 \u092e\u0947\u0902 \u092a\u0930\u093f\u092f\u094b\u091c\u0928\u093e \u0905\u0927\u093f\u0915\u093e\u0930\u0940 \u0915\u0940 \u090f\u0915 \u0930\u093f\u0915\u094d\u0924\u093f",
+   "scale": "",
+   "schedule": "",
+   "source_id": "cris",
+   "source_name": "CRIS",
+   "url": "https://cris.org.in/PDF/Project_Officers/VC 54 2026 R 65 2026.pdf",
    "vacancy_date": null
   },
   "7564d55a66c8f1b9": {
@@ -2968,6 +3044,22 @@
    "url": "https://hridc.co.in/pdf/Executive ST.pdf",
    "vacancy_date": null
   },
+  "83c414c464eece3f": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "RBI Grade A Notification 2026 Out for 40 General Officer Posts: Check Exam Date, Schedule & Eligibility Details",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/rbi-grade-a-notification-2026-out-for-40-general-officer-posts/68670",
+   "vacancy_date": null
+  },
   "847ecb2ce260a780": {
    "deadline_note": "",
    "first_seen": "2026-08-07",
@@ -3054,26 +3146,6 @@
    "source_id": "nmrc",
    "source_name": "NMRC (Noida)",
    "url": "https://www.nmrcnoida.com/Upload/CareersRecentItems/44/Officer Posts 01.04.2026.pdf",
-   "vacancy_date": null
-  },
-  "899cd1136ca34a39": {
-   "deadline_note": "",
-   "first_seen": "2026-08-02",
-   "group": "Railway PSU",
-   "issue_date": null,
-   "kind": "change",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "Konkan Railway",
-   "post": "Page content changed - no new document link found",
-   "scale": "",
-   "schedule": "",
-   "source_id": "krcl",
-   "source_name": "Konkan Railway",
-   "url": "https://konkanrailway.com/vacancy",
    "vacancy_date": null
   },
   "8a1f7bff335e6bc9": {
@@ -3188,6 +3260,22 @@
    "url": "https://cris.org.in/PDF/Project_Assistants/VC 49 of 2026.pdf",
    "vacancy_date": null
   },
+  "8c8b26213a38676a": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "Mazagon Dock Recruitment 2026: Director Technical Vacancy, Eligibility",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/mazagon-dock-recruitment-2026-director-technical-vacancy-eligibility/68464",
+   "vacancy_date": null
+  },
   "8e8bfeea264d4747": {
    "deadline_note": "",
    "first_seen": "2026-08-12",
@@ -3274,6 +3362,22 @@
    "source_id": "kmrl",
    "source_name": "KMRL (Kochi)",
    "url": "https://kochimetro.org/careers/site_media/notifications/190.pdf",
+   "vacancy_date": null
+  },
+  "922bfc8babde00a9": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "RVNL Director (Personnel) Vacancy: PESB Invites Applications for Board-Level Post",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/rvnl-director-personnel-vacancy-pesb-invites-applications-for-board-level-post/68429",
    "vacancy_date": null
   },
   "93c57f74e19585c5": {
@@ -3652,6 +3756,22 @@
    "url": "https://kochimetro.org/careers/site_media/notifications/102.pdf",
    "vacancy_date": null
   },
+  "9e01c5563b566a08": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "FSIB Invites Applications for Managing Director Post in LIC",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/fsib-invites-applications-for-managing-director-post-in-lic/68591",
+   "vacancy_date": null
+  },
   "a036ff01b42cd48e": {
    "deadline_note": "",
    "first_seen": "2026-08-15",
@@ -4006,6 +4126,22 @@
    "source_id": "cris",
    "source_name": "CRIS",
    "url": "https://cris.org.in/PDF/Non_Gazetted/document (57)_merged.pdf",
+   "vacancy_date": null
+  },
+  "b0d2032897c896c1": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "NSIC Announces Special Recruitment Drive for SC, ST & OBC Candidates \u2013 42 Vacancies",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/nsic-announces-special-recruitment-drive-for-sc-st-obc-candidates-42-vacancies/68413",
    "vacancy_date": null
   },
   "b1b573b45911fbdd": {
@@ -5108,6 +5244,22 @@
    "url": "https://kochimetro.org/careers/site_media/notifications/215.pdf",
    "vacancy_date": null
   },
+  "dc3a15f336c46012": {
+   "deadline_note": "",
+   "first_seen": "2026-12-01",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "BEML Recruitment 2026: 83 Executive Posts from Engineer to General Manager, Apply by 3 December",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/beml-recruitment-2026-83-executive-posts-from-engineer-to-general-manager-apply-by-3-december/68512",
+   "vacancy_date": null
+  },
   "dcf808fac8fc0c93": {
    "deadline_note": "",
    "first_seen": "2026-09-19",
@@ -5796,24 +5948,20 @@
    "url": "https://www.mahametro.org/pdf/Advt. N_HR_07_2026.pdf",
    "vacancy_date": null
   },
-  "fd93d39333fef463": {
+  "fc64860525438448": {
    "deadline_note": "",
-   "first_seen": "2026-08-02",
+   "first_seen": "2026-12-01",
    "group": "Cross-check",
    "issue_date": null,
    "kind": "document",
    "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
    "organisation": "PSU Connect - Jobs",
-   "post": "MECL Recruitment 2026: 13 Executive Trainee Posts via UPSC ESE 2024",
+   "post": "NHPC Recruitment 2026: 291 Trainee Engineer and Trainee Officer Posts, Apply Online from 27 November",
    "scale": "",
    "schedule": "",
    "source_id": "psuconnect",
    "source_name": "PSU Connect - Jobs",
-   "url": "https://www.psuconnect.in/Jobs/mecl-recruitment-2026-13-executive-trainee-posts-via-upsc-ese-2024",
+   "url": "https://www.psuconnect.in/Jobs/nhpc-recruitment-2026-291-trainee-engineer-and-trainee-officer-posts-apply-online-from-27-november/68523",
    "vacancy_date": null
   },
   "fe43a662e65eab5e": {
@@ -5857,7 +6005,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-11-30",
+ "last_run": "2026-12-01",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -5982,7 +6130,7 @@
    "text_hash": "b51d535da3c9508c36e4c2b449567a83de512479"
   },
   "cris": {
-   "doc_count": 379,
+   "doc_count": 380,
    "docs": [
     "https://cris.org.in/PDF/10th Select Panel for the Post of ASE-2019.pdf",
     "https://cris.org.in/PDF/9th select panel for the post of ASE-2019.pdf",
@@ -6321,6 +6469,7 @@
     "https://cris.org.in/PDF/Project_Officers/VC 49 of 2026.pdf",
     "https://cris.org.in/PDF/Project_Officers/VC 51 2026 R 25 n 46 of 2025.pdf",
     "https://cris.org.in/PDF/Project_Officers/VC 52 of 2026.pdf",
+    "https://cris.org.in/PDF/Project_Officers/VC 54 2026 R 65 2026.pdf",
     "https://cris.org.in/PDF/Project_Officers/VC 54 of 2026.pdf",
     "https://cris.org.in/PDF/Project_Officers/VC 8   2024 PA  WISE GROUP.pdf",
     "https://cris.org.in/PDF/Project_Officers/VC13.23.pdf",
@@ -6364,7 +6513,7 @@
     "https://cris.org.in/PDF/V_SELECT_PANEL_ASE_2019.pdf",
     "https://cris.org.in/loadpage?page=indexcareer"
    ],
-   "text_hash": "12ec99b9ffe25fbb35fedeeca3c7068db55490e1"
+   "text_hash": "95afb5ed00d988a1b546d2fe5bf055ca423e74ab"
   },
   "dfccil": {
    "doc_count": 28,
@@ -7447,25 +7596,24 @@
    "text_hash": "758c5fba63010e366692134546e76ae1ffa23788"
   },
   "psuconnect": {
-   "doc_count": 15,
+   "doc_count": 14,
    "docs": [
-    "https://www.psuconnect.in/Jobs/bel-recruitment-2026-medical-officer-eii-posts-on-fixed-term-basis-apply-by-15-dec",
-    "https://www.psuconnect.in/Jobs/beml-recruitment-2026-83-executive-posts-from-engineer-to-general-manager-apply-by-3-december",
-    "https://www.psuconnect.in/Jobs/exim-bank-md-vacancy-2026-fsib-invites-applications-last-date-21-december",
-    "https://www.psuconnect.in/Jobs/fsib-invites-applications-for-managing-director-post-in-lic",
-    "https://www.psuconnect.in/Jobs/mazagon-dock-recruitment-2026-director-technical-vacancy-eligibility",
-    "https://www.psuconnect.in/Jobs/nhpc-invites-applications-for-45-trainee-engineer-and-officer-posts-through-gate-2026-scores",
-    "https://www.psuconnect.in/Jobs/nhpc-recruitment-2026-291-trainee-engineer-and-trainee-officer-posts-apply-online-from-27-november",
-    "https://www.psuconnect.in/Jobs/northern-railway-sports-quota-recruitment-2026-27-21-vacancies",
-    "https://www.psuconnect.in/Jobs/nsic-announces-special-recruitment-drive-for-sc-st-obc-candidates-42-vacancies",
-    "https://www.psuconnect.in/Jobs/oil-india-limited-recruitment-2026-consultant-electrical-engineering-at-rajasthan-fields-apply-by-05-dec",
-    "https://www.psuconnect.in/Jobs/ongc-ca-cma-industrial-training-2026-50-posts-stipend-27-000",
-    "https://www.psuconnect.in/Jobs/psu-jobs-without-gate-2026-full-list-of-companies-hiring-via-own-exam",
-    "https://www.psuconnect.in/Jobs/rvnl-director-personnel-vacancy-pesb-invites-applications-for-board-level-post",
-    "https://www.psuconnect.in/Jobs/sail-bhilai-steel-plant-director-vacancy-2026-apply-by-dec-21",
+    "https://www.psuconnect.in/Jobs/bel-recruitment-2026-medical-officer-eii-posts-on-fixed-term-basis-apply-by-15-dec/68432",
+    "https://www.psuconnect.in/Jobs/beml-recruitment-2026-83-executive-posts-from-engineer-to-general-manager-apply-by-3-december/68512",
+    "https://www.psuconnect.in/Jobs/exim-bank-md-vacancy-2026-fsib-invites-applications-last-date-21-december/68426",
+    "https://www.psuconnect.in/Jobs/fsib-invites-applications-for-managing-director-post-in-lic/68591",
+    "https://www.psuconnect.in/Jobs/mazagon-dock-recruitment-2026-director-technical-vacancy-eligibility/68464",
+    "https://www.psuconnect.in/Jobs/nhpc-recruitment-2026-291-trainee-engineer-and-trainee-officer-posts-apply-online-from-27-november/68523",
+    "https://www.psuconnect.in/Jobs/northern-railway-sports-quota-recruitment-2026-27-21-vacancies/68428",
+    "https://www.psuconnect.in/Jobs/nsic-announces-special-recruitment-drive-for-sc-st-obc-candidates-42-vacancies/68413",
+    "https://www.psuconnect.in/Jobs/oil-india-limited-recruitment-2026-consultant-electrical-engineering-at-rajasthan-fields-apply-by-05-dec/68439",
+    "https://www.psuconnect.in/Jobs/rbi-grade-a-notification-2026-out-for-40-general-officer-posts/68670",
+    "https://www.psuconnect.in/Jobs/rvnl-director-personnel-vacancy-pesb-invites-applications-for-board-level-post/68429",
+    "https://www.psuconnect.in/Jobs/sail-bhilai-steel-plant-director-vacancy-2026-apply-by-dec-21/68612",
+    "https://www.psuconnect.in/Jobs/union-bank-cro-recruitment-2026-chief-risk-officer-job-apply-online/68632",
     "https://www.psuconnect.in/advertise-with-psuconnect"
    ],
-   "text_hash": "de0e0a3d363606b333d19da29741171e50a71f3a"
+   "text_hash": "878b33025a24de274ee0e558f8129cd6f66730b4"
   },
   "railtel": {
    "doc_count": 518,
