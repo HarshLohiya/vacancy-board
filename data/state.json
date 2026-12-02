@@ -1584,26 +1584,6 @@
    "url": "https://indianrailways.gov.in/public/cms/downloadCommonCmsDocMst/1392/ANNUAL_STATISTICAL_STATEMENTS_Bilingual_2024-25_(1).pdf",
    "vacancy_date": null
   },
-  "495a8f92c061e346": {
-   "deadline_note": "",
-   "first_seen": "2026-08-04",
-   "group": "Railway PSU",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "2026-08-07",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": true,
-   "organisation": "RailTel",
-   "post": "List of RailTel Business Associate",
-   "scale": "",
-   "schedule": "",
-   "source_id": "railtel",
-   "source_name": "RailTel",
-   "url": "https://www.railtel.in/images/pdf/List of RailTels Business Associates (Last updated on 03-08-2026).pdf",
-   "vacancy_date": null
-  },
   "4adf989c06fcffad": {
    "deadline_note": "",
    "first_seen": "2026-08-06",
@@ -2680,26 +2660,6 @@
    "url": "https://www.psuconnect.in/Jobs/irctc-recruitment-2026-group-general-manager-hrd-on-deputation",
    "vacancy_date": null
   },
-  "7acc9de1ff9d06f7": {
-   "deadline_note": "",
-   "first_seen": "2026-08-04",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "CMRL (Chennai)",
-   "post": "Monthly Ridership",
-   "scale": "",
-   "schedule": "",
-   "source_id": "cmrl",
-   "source_name": "CMRL (Chennai)",
-   "url": "https://chennaimetrorail.org/wp-content/uploads/2026/08/Media-wise-Ridership-details_Apr_2023-to-July_2026.pdf",
-   "vacancy_date": null
-  },
   "7b78560921ba3393": {
    "deadline_note": "",
    "first_seen": "2026-08-11",
@@ -2734,26 +2694,6 @@
    "source_id": "cmrl",
    "source_name": "CMRL (Chennai)",
    "url": "https://chennaimetrorail.org/job-notifications/",
-   "vacancy_date": null
-  },
-  "7c4cb72917cce654": {
-   "deadline_note": "",
-   "first_seen": "2026-08-04",
-   "group": "Railway PSU",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "CRIS",
-   "post": "\u0915\u094d\u0930\u093f\u0938, \u0928\u0908 \u0926\u093f\u0932\u094d\u0932\u0940 \u092e\u0947\u0902 \u090f\u0917\u094d\u091c\u0940\u0915\u094d\u092f\u0942\u091f\u093f\u0935/\u0938\u0940\u090f\u0928 \u0915\u0947 \u090f\u0915 \u092a\u0926 \u0915\u0940 \u0930\u093f\u0915\u094d\u0924\u093f \u092a\u094d\u0930\u0924\u093f\u0928\u093f\u092f\u0941\u0915\u094d\u0924\u093f \u0915\u0947 \u0906\u0927\u093e\u0930 \u092a\u0930 \u0939\u0948\u0964",
-   "scale": "",
-   "schedule": "",
-   "source_id": "cris",
-   "source_name": "CRIS",
-   "url": "https://cris.org.in/PDF/Non_Gazetted/document (30)_merged.pdf",
    "vacancy_date": null
   },
   "7e0fccc8395fec32": {
@@ -3936,6 +3876,22 @@
    "url": "https://cris.org.in/PDF/Project_Officers/VC 40 of 2026.pdf",
    "vacancy_date": null
   },
+  "a53ce3b54f47539b": {
+   "deadline_note": "",
+   "first_seen": "2026-12-02",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "ONGC Calls Candidates for Medical Examination for Geologist and Engineer Posts (E1 Level)",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/ongc-calls-candidates-for-medical-examination-for-geologist-and-engineer-posts-e1-level/68729",
+   "vacancy_date": null
+  },
   "a5d7425b426783bc": {
    "deadline_note": "",
    "first_seen": "2026-11-28",
@@ -5008,6 +4964,22 @@
    "url": "https://cris.org.in/PDF/Project_Officers/VC 40 2026 R 58 2026.pdf",
    "vacancy_date": null
   },
+  "d7ccbcc56655ad3b": {
+   "deadline_note": "",
+   "first_seen": "2026-12-02",
+   "group": "Metro",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "GMRC (Ahmedabad, Surat)",
+   "post": "Click here for detailed recruitment notification",
+   "scale": "",
+   "schedule": "",
+   "source_id": "gmrc",
+   "source_name": "GMRC (Ahmedabad, Surat)",
+   "url": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-Notification-of-DGM-RS-2122026.pdf",
+   "vacancy_date": null
+  },
   "d7e1f1c0cc435ee5": {
    "deadline_note": "",
    "first_seen": "2026-08-07",
@@ -6005,7 +5977,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-01",
+ "last_run": "2026-12-03",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -6555,7 +6527,7 @@
    "text_hash": "4ba37f1675249091dbd2387dd68ea9d962a2b1f6"
   },
   "gmrc": {
-   "doc_count": 247,
+   "doc_count": 248,
    "docs": [
     "https://www.gujaratmetrorail.com/careers/",
     "https://www.gujaratmetrorail.com/wp-content/uploads/2024/01/Corrigendum-to-recruitment-notification-dated-10.05.23.pdf",
@@ -6803,9 +6775,10 @@
     "https://www.gujaratmetrorail.com/wp-content/uploads/2026/11/Recruitment-notification-dated-14.11.2026.pdf",
     "https://www.gujaratmetrorail.com/wp-content/uploads/2026/11/Recruitment-notification-dated-3.11.2026-2.pdf",
     "https://www.gujaratmetrorail.com/wp-content/uploads/2026/11/Recruitment-notification-of-Rolling-Stock-dept-21112026.pdf",
+    "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-Notification-of-DGM-RS-2122026.pdf",
     "https://www.gujaratmetrorail.com/wp-content/uploads/Others/Application-Format-GMRC.pdf"
    ],
-   "text_hash": "c5337dc3d3740421ef04b7895435dedb8794e43d"
+   "text_hash": "270f0553e9a26fd741f2f4a467f09b35250c4d8a"
   },
   "gride": {
    "doc_count": 4,
@@ -7605,15 +7578,15 @@
     "https://www.psuconnect.in/Jobs/mazagon-dock-recruitment-2026-director-technical-vacancy-eligibility/68464",
     "https://www.psuconnect.in/Jobs/nhpc-recruitment-2026-291-trainee-engineer-and-trainee-officer-posts-apply-online-from-27-november/68523",
     "https://www.psuconnect.in/Jobs/northern-railway-sports-quota-recruitment-2026-27-21-vacancies/68428",
-    "https://www.psuconnect.in/Jobs/nsic-announces-special-recruitment-drive-for-sc-st-obc-candidates-42-vacancies/68413",
     "https://www.psuconnect.in/Jobs/oil-india-limited-recruitment-2026-consultant-electrical-engineering-at-rajasthan-fields-apply-by-05-dec/68439",
+    "https://www.psuconnect.in/Jobs/ongc-calls-candidates-for-medical-examination-for-geologist-and-engineer-posts-e1-level/68729",
     "https://www.psuconnect.in/Jobs/rbi-grade-a-notification-2026-out-for-40-general-officer-posts/68670",
     "https://www.psuconnect.in/Jobs/rvnl-director-personnel-vacancy-pesb-invites-applications-for-board-level-post/68429",
     "https://www.psuconnect.in/Jobs/sail-bhilai-steel-plant-director-vacancy-2026-apply-by-dec-21/68612",
     "https://www.psuconnect.in/Jobs/union-bank-cro-recruitment-2026-chief-risk-officer-job-apply-online/68632",
     "https://www.psuconnect.in/advertise-with-psuconnect"
    ],
-   "text_hash": "878b33025a24de274ee0e558f8129cd6f66730b4"
+   "text_hash": "a246f4fb4a0143d792263f726b7ff30b2e15eed2"
   },
   "railtel": {
    "doc_count": 518,
