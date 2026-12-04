@@ -2400,6 +2400,22 @@
    "url": "https://www.psuconnect.in/Jobs/psu-jobs-2026-grid-india-director-recruitment-salary-up-to-3-40-lakh",
    "vacancy_date": null
   },
+  "6f3efc585d2a92e2": {
+   "deadline_note": "",
+   "first_seen": "2026-12-04",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "THDC India Limited Recruitment 2026: Apply Online for Field Engineer & Field Officer Posts",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/thdc-india-limited-recruitment-2026-apply-online-for-field-engineer-field-officer-posts/68793",
+   "vacancy_date": null
+  },
   "70db4316a4e67b57": {
    "deadline_note": "",
    "first_seen": "2026-11-26",
@@ -5977,7 +5993,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-03",
+ "last_run": "2026-12-04",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -7569,24 +7585,23 @@
    "text_hash": "758c5fba63010e366692134546e76ae1ffa23788"
   },
   "psuconnect": {
-   "doc_count": 14,
+   "doc_count": 13,
    "docs": [
     "https://www.psuconnect.in/Jobs/bel-recruitment-2026-medical-officer-eii-posts-on-fixed-term-basis-apply-by-15-dec/68432",
     "https://www.psuconnect.in/Jobs/beml-recruitment-2026-83-executive-posts-from-engineer-to-general-manager-apply-by-3-december/68512",
-    "https://www.psuconnect.in/Jobs/exim-bank-md-vacancy-2026-fsib-invites-applications-last-date-21-december/68426",
     "https://www.psuconnect.in/Jobs/fsib-invites-applications-for-managing-director-post-in-lic/68591",
     "https://www.psuconnect.in/Jobs/mazagon-dock-recruitment-2026-director-technical-vacancy-eligibility/68464",
     "https://www.psuconnect.in/Jobs/nhpc-recruitment-2026-291-trainee-engineer-and-trainee-officer-posts-apply-online-from-27-november/68523",
-    "https://www.psuconnect.in/Jobs/northern-railway-sports-quota-recruitment-2026-27-21-vacancies/68428",
     "https://www.psuconnect.in/Jobs/oil-india-limited-recruitment-2026-consultant-electrical-engineering-at-rajasthan-fields-apply-by-05-dec/68439",
     "https://www.psuconnect.in/Jobs/ongc-calls-candidates-for-medical-examination-for-geologist-and-engineer-posts-e1-level/68729",
     "https://www.psuconnect.in/Jobs/rbi-grade-a-notification-2026-out-for-40-general-officer-posts/68670",
     "https://www.psuconnect.in/Jobs/rvnl-director-personnel-vacancy-pesb-invites-applications-for-board-level-post/68429",
     "https://www.psuconnect.in/Jobs/sail-bhilai-steel-plant-director-vacancy-2026-apply-by-dec-21/68612",
+    "https://www.psuconnect.in/Jobs/thdc-india-limited-recruitment-2026-apply-online-for-field-engineer-field-officer-posts/68793",
     "https://www.psuconnect.in/Jobs/union-bank-cro-recruitment-2026-chief-risk-officer-job-apply-online/68632",
     "https://www.psuconnect.in/advertise-with-psuconnect"
    ],
-   "text_hash": "a246f4fb4a0143d792263f726b7ff30b2e15eed2"
+   "text_hash": "6d8fc310c2f202b74a6560717b89187526a3ecdf"
   },
   "railtel": {
    "doc_count": 518,
