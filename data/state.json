@@ -904,26 +904,6 @@
    "url": "https://www.psuconnect.in/Jobs/ntpc-director-operations-vacancy-out-1-80-3-40-lakh-salary-apply-before-14-dec-2026",
    "vacancy_date": null
   },
-  "2d776072c6618e0b": {
-   "deadline_note": "",
-   "first_seen": "2026-08-10",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "2026-08-30",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": true,
-   "organisation": "MPMRCL (Bhopal, Indore)",
-   "post": "Sunday / Holiday Timetable",
-   "scale": "",
-   "schedule": "",
-   "source_id": "mpmrcl",
-   "source_name": "MPMRCL (Bhopal, Indore)",
-   "url": "https://mpmetrorail.com/uploads/media/Bhopal_Metro_Sunday_Holiday_Timetable.pdf",
-   "vacancy_date": null
-  },
   "2da90a0e4c26c331": {
    "deadline_note": "",
    "first_seen": "2026-12-05",
@@ -1840,26 +1820,6 @@
    "url": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,5,2703,3124",
    "vacancy_date": null
   },
-  "6f309db82e6ceeb4": {
-   "deadline_note": "",
-   "first_seen": "2026-08-10",
-   "group": "Cross-check",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "PSU Connect - Jobs",
-   "post": "PSU Jobs 2026: GRID-INDIA Director Recruitment, Salary Up to \u20b93.40 Lakh",
-   "scale": "",
-   "schedule": "",
-   "source_id": "psuconnect",
-   "source_name": "PSU Connect - Jobs",
-   "url": "https://www.psuconnect.in/Jobs/psu-jobs-2026-grid-india-director-recruitment-salary-up-to-3-40-lakh",
-   "vacancy_date": null
-  },
   "6f3efc585d2a92e2": {
    "deadline_note": "",
    "first_seen": "2026-12-04",
@@ -2242,6 +2202,22 @@
    "source_id": "hridc",
    "source_name": "HRIDC (Haryana)",
    "url": "https://hridc.co.in/pdf/Executive ST.pdf",
+   "vacancy_date": null
+  },
+  "83a2e638e203b81d": {
+   "deadline_note": "",
+   "first_seen": "2026-12-09",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "Oil India Recruitment 2026: Walk-in for 4 Pharmacist and 1 Public Health Assistant Posts",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/oil-india-recruitment-2026-walk-in-for-4-pharmacist-and-1-public-health-assistant-posts/69117",
    "vacancy_date": null
   },
   "83c414c464eece3f": {
@@ -4569,7 +4545,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-08",
+ "last_run": "2026-12-09",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -6156,12 +6132,13 @@
    "text_hash": "758c5fba63010e366692134546e76ae1ffa23788"
   },
   "psuconnect": {
-   "doc_count": 12,
+   "doc_count": 13,
    "docs": [
     "https://www.psuconnect.in/Jobs/bel-navi-mumbai-apprentice-recruitment-2026-walk-in-interview-on-21-december/68968",
     "https://www.psuconnect.in/Jobs/bhel-opens-2027-trainee-recruitment-415-vacancies-for-engineer-and-supervisor-trainees/68831",
     "https://www.psuconnect.in/Jobs/fsib-invites-applications-for-managing-director-post-in-lic/68591",
     "https://www.psuconnect.in/Jobs/oil-india-pwbd-document-verification-list-17-22-dec-2026/68917",
+    "https://www.psuconnect.in/Jobs/oil-india-recruitment-2026-walk-in-for-4-pharmacist-and-1-public-health-assistant-posts/69117",
     "https://www.psuconnect.in/Jobs/ongc-calls-candidates-for-medical-examination-for-geologist-and-engineer-posts-e1-level/68729",
     "https://www.psuconnect.in/Jobs/pesb-opens-goa-shipyard-director-operations-post/68860",
     "https://www.psuconnect.in/Jobs/rbi-grade-a-notification-2026-out-for-40-general-officer-posts/68670",
@@ -6171,7 +6148,7 @@
     "https://www.psuconnect.in/Jobs/union-bank-cro-recruitment-2026-chief-risk-officer-job-apply-online/68632",
     "https://www.psuconnect.in/advertise-with-psuconnect"
    ],
-   "text_hash": "a8490fc8c34382532f975d37de0fb215dd0972b7"
+   "text_hash": "09193caf6e58703b85bb59a16d98d317c5377f15"
   },
   "railtel": {
    "doc_count": 518,
