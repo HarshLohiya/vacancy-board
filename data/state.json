@@ -2576,26 +2576,6 @@
    "url": "https://cris.org.in/PDF/Project_Officers/VC 52 of 2026.pdf",
    "vacancy_date": null
   },
-  "a7ccf4776db93783": {
-   "deadline_note": "",
-   "first_seen": "2026-08-13",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "GMRC (Ahmedabad, Surat)",
-   "post": "Corrigendum",
-   "scale": "",
-   "schedule": "",
-   "source_id": "gmrc",
-   "source_name": "GMRC (Ahmedabad, Surat)",
-   "url": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/08/Corrigendum-GMRCLHRRECTCivilJul-202622.pdf",
-   "vacancy_date": null
-  },
   "a942eaa762b8803a": {
    "deadline_note": "",
    "first_seen": "2026-11-13",
@@ -3230,6 +3210,22 @@
    "source_id": "psuconnect",
    "source_name": "PSU Connect - Jobs",
    "url": "https://www.psuconnect.in/Jobs/gail-recruitment-2026-chief-general-manager-law-vacancy",
+   "vacancy_date": null
+  },
+  "cf7cce75e3f34d97": {
+   "deadline_note": "",
+   "first_seen": "2026-12-12",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "Bharat Electronics Limited Kotdwar Apprenticeship 2026: \u20b917,500 Stipend, 48 Posts, Walk-In on 18 Dec for BEL Kotdwar Jobs in Uttarakhand",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/bharat-electronics-limited-kotdwar-apprenticeship-2026/69307",
    "vacancy_date": null
   },
   "d08874d514696962": {
@@ -4023,29 +4019,9 @@
    "source_name": "PSU Connect - Jobs",
    "url": "https://www.psuconnect.in/Jobs/nhpc-recruitment-2026-291-trainee-engineer-and-trainee-officer-posts-apply-online-from-27-november/68523",
    "vacancy_date": null
-  },
-  "fe43a662e65eab5e": {
-   "deadline_note": "",
-   "first_seen": "2026-08-13",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "GMRC (Ahmedabad, Surat)",
-   "post": "Corrigendum",
-   "scale": "",
-   "schedule": "",
-   "source_id": "gmrc",
-   "source_name": "GMRC (Ahmedabad, Surat)",
-   "url": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/08/Corrigendum-GMRCLHRRECTSysJul-202623.pdf",
-   "vacancy_date": null
   }
  },
- "last_run": "2026-12-11",
+ "last_run": "2026-12-12",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -5636,6 +5612,7 @@
    "doc_count": 11,
    "docs": [
     "https://www.psuconnect.in/Jobs/bel-navi-mumbai-apprentice-recruitment-2026-walk-in-interview-on-21-december/68968",
+    "https://www.psuconnect.in/Jobs/bharat-electronics-limited-kotdwar-apprenticeship-2026/69307",
     "https://www.psuconnect.in/Jobs/bhel-opens-2027-trainee-recruitment-415-vacancies-for-engineer-and-supervisor-trainees/68831",
     "https://www.psuconnect.in/Jobs/oil-india-pwbd-document-verification-list-17-22-dec-2026/68917",
     "https://www.psuconnect.in/Jobs/oil-india-recruitment-2026-walk-in-for-4-pharmacist-and-1-public-health-assistant-posts/69117",
@@ -5644,10 +5621,9 @@
     "https://www.psuconnect.in/Jobs/rbi-grade-a-notification-2026-out-for-40-general-officer-posts/68670",
     "https://www.psuconnect.in/Jobs/rrc-northern-railway-postpones-junior-engineer-document-verification-scheduled-for-8-december/68918",
     "https://www.psuconnect.in/Jobs/thdc-india-limited-recruitment-2026-apply-online-for-field-engineer-field-officer-posts/68793",
-    "https://www.psuconnect.in/Jobs/union-bank-cro-recruitment-2026-chief-risk-officer-job-apply-online/68632",
     "https://www.psuconnect.in/advertise-with-psuconnect"
    ],
-   "text_hash": "37202b8756126ab316d5716d85bf4248ddfce913"
+   "text_hash": "fedb8535a3b0a71413df2c8212085c3676abbc9e"
   },
   "railtel": {
    "doc_count": 518,
