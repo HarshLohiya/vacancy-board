@@ -48,6 +48,22 @@
    "url": "https://www.psuconnect.in/Jobs/exim-bank-md-vacancy-2026-fsib-invites-applications-last-date-21-december",
    "vacancy_date": null
   },
+  "035b1e2268ca784f": {
+   "deadline_note": "",
+   "first_seen": "2026-12-15",
+   "group": "Metro",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "NCRTC (RRTS)",
+   "post": "Advertisement & Branding",
+   "scale": "",
+   "schedule": "",
+   "source_id": "ncrtc",
+   "source_name": "NCRTC (RRTS)",
+   "url": "https://ncrtc.in/ars-commercial-development-in-parking-areas/",
+   "vacancy_date": null
+  },
   "0411687c4bb55a65": {
    "deadline_note": "",
    "first_seen": "2026-10-08",
@@ -586,6 +602,22 @@
    "source_id": "psuconnect",
    "source_name": "PSU Connect - Jobs",
    "url": "https://www.psuconnect.in/Jobs/rrc-northern-railway-postpones-junior-engineer-document-verification-scheduled-for-8-december/68918",
+   "vacancy_date": null
+  },
+  "1c62aa8d1f1b39b4": {
+   "deadline_note": "",
+   "first_seen": "2026-12-15",
+   "group": "Metro",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "CMRL (Chennai)",
+   "post": "Monthly Ridership",
+   "scale": "",
+   "schedule": "",
+   "source_id": "cmrl",
+   "source_name": "CMRL (Chennai)",
+   "url": "https://chennaimetrorail.org/wp-content/uploads/2026/12/Media-wise-Ridership-details_April_2023-to-November_2026.pdf",
    "vacancy_date": null
   },
   "1d64be330d26bc4b": {
@@ -1694,6 +1726,22 @@
    "source_id": "gmrc",
    "source_name": "GMRC (Ahmedabad, Surat)",
    "url": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/09/Corrigendum-to-recruitment-notification-dt.-19.9.2026.pdf",
+   "vacancy_date": null
+  },
+  "7386820d139d66b4": {
+   "deadline_note": "",
+   "first_seen": "2026-12-15",
+   "group": "Metro",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "MahaMetro",
+   "post": "View",
+   "scale": "",
+   "schedule": "",
+   "source_id": "mahametro",
+   "source_name": "MahaMetro",
+   "url": "https://www.mahametro.org/pdf/Advt 09_2026_OnM Proj.pdf",
    "vacancy_date": null
   },
   "73f601ade8c445ea": {
@@ -4057,7 +4105,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-14",
+ "last_run": "2026-12-16",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -4171,8 +4219,8 @@
     "https://chennaimetrorail.org/wp-content/uploads/2026/11/CMRL-Detailed-Employment-Notification-No.CMRL-HR-REG-08-2026-dated-25-11-2026-for-the-post-of-GM-Operations-on-Regular-basis-Last-date-for-submission-is-15-12-2026.pdf",
     "https://chennaimetrorail.org/wp-content/uploads/2026/11/Cancellation-Notice-for-the-post-of-COO-on-Contract-basis-published-vide-Emp-Notification-CMAML-HR-CON-01-2025-dated-24-12-2025.pdf",
     "https://chennaimetrorail.org/wp-content/uploads/2026/11/Cancellation-Notice-for-the-post-of-GM-Operations-on-regular-basis-published-vide-Emp-Notification-CMRL-HR-CON-03-2026-dated-01-07-2026.pdf",
-    "https://chennaimetrorail.org/wp-content/uploads/2026/11/Media-wise-Ridership-details_April_2023-to-October_2026new.pdf",
-    "https://chennaimetrorail.org/wp-content/uploads/2026/11/Phase-I-II-Updated-Map_Name-change-28.07.2026.pdf"
+    "https://chennaimetrorail.org/wp-content/uploads/2026/11/Phase-I-II-Updated-Map_Name-change-28.07.2026.pdf",
+    "https://chennaimetrorail.org/wp-content/uploads/2026/12/Media-wise-Ridership-details_April_2023-to-November_2026.pdf"
    ],
    "text_hash": "2414853661050c42f909dff5897da4ac0d1326a3"
   },
@@ -4915,7 +4963,7 @@
     "https://ircon.org/sites/default/files/2026-05/Financial%20Highilghts_0.pdf",
     "https://ircon.org/tender/tender-notice"
    ],
-   "text_hash": "0b5c14059e3a6c0377711669c74eed35f793a82f"
+   "text_hash": "a902ae3dea7ced8fc75f09e66da00a3b00d5e66b"
   },
   "irctc": {
    "doc_count": 10,
@@ -5109,7 +5157,7 @@
    "text_hash": "2b1a490794227d341532b6772ef206e497643f9c"
   },
   "mahametro": {
-   "doc_count": 178,
+   "doc_count": 179,
    "docs": [
     "https://cdn3.digialm.com/EForms/configuredHtml/1709/65107/login.html",
     "https://g26.tcsion.com/OnlineAssessment/index.html?31582@@M212",
@@ -5132,6 +5180,7 @@
     "https://www.mahametro.org/pdf/Advertisement_29052025_FINAL.pdf",
     "https://www.mahametro.org/pdf/Advertisment_HR_1_16 22_2_16_corrig (1) 12th march.pdf",
     "https://www.mahametro.org/pdf/Advertisment_HR_22_02_2016.pdf",
+    "https://www.mahametro.org/pdf/Advt 09_2026_OnM Proj.pdf",
     "https://www.mahametro.org/pdf/Advt HR 05 2017 dated 18_3_2016_SF .pdf",
     "https://www.mahametro.org/pdf/Advt HR 06 2017_SF.pdf",
     "https://www.mahametro.org/pdf/Advt HR 2017_04_ Dated_16_01_2017_CPMAddlCPMDGM.pdf",
@@ -5290,7 +5339,7 @@
     "https://www.mahametro.org/pdf/extension_MahaMetro_P_HR06_2021.pdf",
     "https://www.mahametro.org/pdf/maha-metro_hr_0228032021.pdf"
    ],
-   "text_hash": "6d6bfefc7e0240844c062b41294072ea7bb40602"
+   "text_hash": "e2be2c0b9e057346c41438f18798aa424e7de7c8"
   },
   "maharail": {
    "doc_count": 3,
@@ -5614,7 +5663,7 @@
    "doc_count": 8,
    "docs": [
     "http://ncrtc.in/wp-content/uploads/2022/08/NCRTC_Procurement-Projections_15012021_R1.pdf",
-    "https://ncrtc.in/ars-commericial-development-in-parking-areas/",
+    "https://ncrtc.in/ars-commercial-development-in-parking-areas/",
     "https://ncrtc.in/empanelment/",
     "https://ncrtc.in/wp-content/uploads/2023/02/Advocate-EOI-for-publication-1.pdf",
     "https://ncrtc.in/wp-content/uploads/2024/07/Namo-Bharat-Inauguration-Coverage.pdf",
@@ -5622,7 +5671,7 @@
     "https://ncrtc.in/wp-content/uploads/2026/09/Debarment_list_07.09.26.pdf",
     "https://ncrtc.in/wp-content/uploads/2026/10/Rolling-EOI-Legal-firms-and-Techno-Commercial-Legal-firms.pdf"
    ],
-   "text_hash": "4ee458f0c6df580a3f38cca2294c63e14174f889"
+   "text_hash": "259b466dcd88712d743b5e8e122f2ba3a35acffe"
   },
   "nhsrcl": {
    "doc_count": 10,
