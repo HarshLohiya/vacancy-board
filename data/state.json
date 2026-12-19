@@ -1468,26 +1468,6 @@
    "url": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/11/Recruitment-notification-dated-3.11.2026-2.pdf",
    "vacancy_date": null
   },
-  "4e711f3b23c1a08b": {
-   "deadline_note": "",
-   "first_seen": "2026-08-20",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "MahaMetro",
-   "post": "View",
-   "scale": "",
-   "schedule": "",
-   "source_id": "mahametro",
-   "source_name": "MahaMetro",
-   "url": "https://www.mahametro.org/pdf/Advt. N_HR_06_2026-new .pdf",
-   "vacancy_date": null
-  },
   "4f83937e66a1952e": {
    "deadline_note": "",
    "first_seen": "2026-11-28",
@@ -2070,6 +2050,22 @@
    "source_id": "kmrcl",
    "source_name": "KMRCL (Kolkata)",
    "url": "https://kmrc.in/admin/uploaded_career/AGM_S&T_DEP_PDF.pdf",
+   "vacancy_date": null
+  },
+  "6e9351714a7d91f6": {
+   "deadline_note": "",
+   "first_seen": "2026-12-19",
+   "group": "Metro",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "CMRL (Chennai)",
+   "post": "Job Details",
+   "scale": "",
+   "schedule": "",
+   "source_id": "cmrl",
+   "source_name": "CMRL (Chennai)",
+   "url": "https://chennaimetrorail.org/wp-content/uploads/2026/12/CMAML-Extension-of-last-date-for-submission-of-application-upto-18-01-2027-for-the-post-of-Chief-Operating-Officer-COO-on-contract-basis.pdf",
    "vacancy_date": null
   },
   "6f1a3be318da6954": {
@@ -3820,6 +3816,22 @@
    "url": "https://www.psuconnect.in/Jobs/bank-of-baroda-invites-applications-for-138-contract-posts/69377",
    "vacancy_date": null
   },
+  "bead572482e3e6f5": {
+   "deadline_note": "",
+   "first_seen": "2026-12-19",
+   "group": "Railway PSU",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "CRIS",
+   "post": "\u0935\u093f\u091c\u094d\u091e\u093e\u092a\u0928",
+   "scale": "",
+   "schedule": "",
+   "source_id": "cris",
+   "source_name": "CRIS",
+   "url": "https://cris.org.in/PDF/Software_Professionals/Advertisement No. 07-360-2026-NDL-FM.pdf",
+   "vacancy_date": null
+  },
   "bfe583b983209dbf": {
    "deadline_note": "",
    "first_seen": "2026-12-07",
@@ -3966,6 +3978,22 @@
    "source_id": "cris",
    "source_name": "CRIS",
    "url": "https://cris.org.in/PDF/Project_Consultant/VC 50 of 2026 consultant.pdf",
+   "vacancy_date": null
+  },
+  "c7ef30fcc17fa263": {
+   "deadline_note": "",
+   "first_seen": "2026-12-19",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "RVNL Recruitment 2026: Apply for Sr. Manager / Manager / Dy. Manager (HR) \u2013 2 Posts on Deputation",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/rvnl-recruitment-2026-2-posts-on-deputation/69653",
    "vacancy_date": null
   },
   "c806c7da46117dc8": {
@@ -5052,26 +5080,6 @@
    "url": "https://kmrc.in/admin/uploaded_career/GM_S&T_EXP_PDF.pdf",
    "vacancy_date": null
   },
-  "f9f9b90c1e41ac01": {
-   "deadline_note": "",
-   "first_seen": "2026-08-20",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "MahaMetro",
-   "post": "View",
-   "scale": "",
-   "schedule": "",
-   "source_id": "mahametro",
-   "source_name": "MahaMetro",
-   "url": "https://www.mahametro.org/pdf/Advt. N_HR_07_2026.pdf",
-   "vacancy_date": null
-  },
   "fa1c86a490a65de5": {
    "deadline_note": "",
    "first_seen": "2026-12-17",
@@ -5137,7 +5145,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-18",
+ "last_run": "2026-12-19",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -5170,7 +5178,7 @@
    "text_hash": "53223b2f0104558f0cdb818792a9da1871fd337c"
   },
   "cmrl": {
-   "doc_count": 82,
+   "doc_count": 83,
    "docs": [
     "https://chennaimetrorail.org/nit-o-and-m/",
     "https://chennaimetrorail.org/nit-project/",
@@ -5252,10 +5260,11 @@
     "https://chennaimetrorail.org/wp-content/uploads/2026/11/Cancellation-Notice-for-the-post-of-COO-on-Contract-basis-published-vide-Emp-Notification-CMAML-HR-CON-01-2025-dated-24-12-2025.pdf",
     "https://chennaimetrorail.org/wp-content/uploads/2026/11/Cancellation-Notice-for-the-post-of-GM-Operations-on-regular-basis-published-vide-Emp-Notification-CMRL-HR-CON-03-2026-dated-01-07-2026.pdf",
     "https://chennaimetrorail.org/wp-content/uploads/2026/11/Phase-I-II-Updated-Map_Name-change-28.07.2026.pdf",
+    "https://chennaimetrorail.org/wp-content/uploads/2026/12/CMAML-Extension-of-last-date-for-submission-of-application-upto-18-01-2027-for-the-post-of-Chief-Operating-Officer-COO-on-contract-basis.pdf",
     "https://chennaimetrorail.org/wp-content/uploads/2026/12/CMRL-Detailed-Employment-Notification-No.-CMRL-HR-CON-DEP-10-2026-for-the-post-of-Director-Projects-on-Deputation-or-Contract-basis-Last-date-for-online-submission-is-08.01.2027.pdf",
     "https://chennaimetrorail.org/wp-content/uploads/2026/12/Media-wise-Ridership-details_April_2023-to-November_2026.pdf"
    ],
-   "text_hash": "9f61ee9ebe4d82bb1bb8dbb106e446bd5347300f"
+   "text_hash": "67262710ff803c7a931bfebe2a56211822e646ed"
   },
   "concor": {
    "doc_count": 0,
@@ -5263,7 +5272,7 @@
    "text_hash": "b51d535da3c9508c36e4c2b449567a83de512479"
   },
   "cris": {
-   "doc_count": 375,
+   "doc_count": 369,
    "docs": [
     "https://cris.org.in/PDF/Contact details of CRIS Officials (as on 12.06.26).pdf",
     "https://cris.org.in/PDF/Gazetted/170.pdf",
@@ -5611,10 +5620,7 @@
     "https://cris.org.in/PDF/Project_Officers/Vacancy Notice No. 05,2024.pdf",
     "https://cris.org.in/PDF/Project_Officers/vac notice 04 of 2024_PO_FOIS.pdf",
     "https://cris.org.in/PDF/Project_Officers/vacancy notice no. 18-2023 for PO.pdf",
-    "https://cris.org.in/PDF/Software_Professionals/ASE IV List for website.pdf",
-    "https://cris.org.in/PDF/Software_Professionals/ASE List for website_5.pdf",
-    "https://cris.org.in/PDF/Software_Professionals/ASE_2023_7  List for website.pdf",
-    "https://cris.org.in/PDF/Software_Professionals/First Select List of ASE 2023.pdf",
+    "https://cris.org.in/PDF/Software_Professionals/Advertisement No. 07-360-2026-NDL-FM.pdf",
     "https://cris.org.in/PDF/Software_Professionals/PROVISIONAL THIRD SELECT LIST FOR  EXECUTIVE (FINANCE & ACCOUNTS) (1).pdf",
     "https://cris.org.in/PDF/Software_Professionals/PROVISIONAL THIRD SELECT LIST FOR EXECUTIVE (PERSONNEL ADMINISTRATION HRD) 2023.pdf",
     "https://cris.org.in/PDF/Software_Professionals/Provisional Fifth Select List for Executive (Personnel Admin HRD).pdf",
@@ -5634,14 +5640,11 @@
     "https://cris.org.in/PDF/Software_Professionals/Provisional Sixth List of Executives.pdf",
     "https://cris.org.in/PDF/Software_Professionals/Provisional Sixth List of Junior Electrical Engineer.pdf",
     "https://cris.org.in/PDF/Software_Professionals/Provisional Third Select List for Junior Electrical Engineer.pdf",
-    "https://cris.org.in/PDF/Software_Professionals/Second Merit List for website.pdf",
     "https://cris.org.in/PDF/Software_Professionals/Seventh list of Executive for publishing on CRIS website.pdf",
     "https://cris.org.in/PDF/Software_Professionals/Seventh list of JEE for publishing on CRIS website.pdf",
-    "https://cris.org.in/PDF/Software_Professionals/Sixth Select List of ASE 2023.pdf",
-    "https://cris.org.in/PDF/Software_Professionals/Third List ASE for website.pdf",
     "https://cris.org.in/loadpage?page=indexcareer"
    ],
-   "text_hash": "93c1112aecb93a63a3af34049f14e3fa3a6493e8"
+   "text_hash": "ada925b6fc4992293ddf90cad52a9dffd8f5d394"
   },
   "dfccil": {
    "doc_count": 28,
@@ -6742,11 +6745,11 @@
     "https://www.psuconnect.in/Jobs/nhpc-apprentice-recruitment-2026-136-posts-apply-by-5-jan/69499",
     "https://www.psuconnect.in/Jobs/nmdc-recruitment-2026-200-iti-posts-in-chhattisgarh/69585",
     "https://www.psuconnect.in/Jobs/nskfdc-md-recruitment-2027-apply-by-january-7/69596",
-    "https://www.psuconnect.in/Jobs/oil-india-recruitment-2026-walk-in-for-4-pharmacist-and-1-public-health-assistant-posts/69117",
+    "https://www.psuconnect.in/Jobs/rvnl-recruitment-2026-2-posts-on-deputation/69653",
     "https://www.psuconnect.in/Jobs/upsc-advt-15-2026-apply-by-15-jan-2027-8-alc-posts/69352",
     "https://www.psuconnect.in/advertise-with-psuconnect"
    ],
-   "text_hash": "36818544e1bd9d568ab160377c89be9f85932c6b"
+   "text_hash": "d009d91b3d09781c5db6ba01a4a41b90e597b839"
   },
   "railtel": {
    "doc_count": 518,
