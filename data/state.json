@@ -488,46 +488,6 @@
    "url": "https://kmrc.in/admin/uploaded_career/notification_for_gm(s&t).pdf",
    "vacancy_date": null
   },
-  "149544efcb311f9d": {
-   "deadline_note": "",
-   "first_seen": "2026-08-21",
-   "group": "Cross-check",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "2026-08-27",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": true,
-   "organisation": "PSU Connect - Jobs",
-   "post": "RailTel Recruitment 2026: Executive Director, GGM, GM Technical Post on Deputation",
-   "scale": "",
-   "schedule": "",
-   "source_id": "psuconnect",
-   "source_name": "PSU Connect - Jobs",
-   "url": "https://www.psuconnect.in/Jobs/railtel-recruitment-2026-executive-director-ggm-gm-technical-post-on-deputation",
-   "vacancy_date": null
-  },
-  "149da28dcea00507": {
-   "deadline_note": "",
-   "first_seen": "2026-08-21",
-   "group": "Railway PSU",
-   "issue_date": null,
-   "kind": "change",
-   "last_date": null,
-   "link_checked": "2026-08-30",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": true,
-   "organisation": "IRCTC",
-   "post": "Page content changed - no new document link found",
-   "scale": "",
-   "schedule": "",
-   "source_id": "irctc",
-   "source_name": "IRCTC",
-   "url": "https://www.irctc.com/recruitment.php",
-   "vacancy_date": null
-  },
   "14cfd055abecd711": {
    "deadline_note": "",
    "first_seen": "2026-11-26",
@@ -594,6 +554,22 @@
    "source_id": "cmrl",
    "source_name": "CMRL (Chennai)",
    "url": "https://chennaimetrorail.org/wp-content/uploads/2026/10/Detailed-Employment-Notification-No.-CMRL-HR-CON-DEP-06-2026-dated-14-10-2026-for-the-posts-of-GM-ST-AGM-Safety-OM-other-posts-Last-Date-03-11-2026.pdf",
+   "vacancy_date": null
+  },
+  "162bf16b55a89615": {
+   "deadline_note": "",
+   "first_seen": "2026-12-20",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "Mazagon Dock Recruitment 2026: 210 Apprentice Vacancies, Apply by January 6",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/mazagon-dock-announces-210-apprentice-vacancies-for-2026-27-batch/69729",
    "vacancy_date": null
   },
   "169e52b99e6d4c38": {
@@ -1532,26 +1508,6 @@
    "url": "https://cris.org.in/PDF/Non_Gazetted/document - AIMS_merged.pdf",
    "vacancy_date": null
   },
-  "525ce5dd1932197c": {
-   "deadline_note": "",
-   "first_seen": "2026-08-21",
-   "group": "Cross-check",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "PSU Connect - Jobs",
-   "post": "RVNL Invites Applications for GM and AGM/JGM/Sr.DGM/DGM (Civil) Posts in Goa on Deputation",
-   "scale": "",
-   "schedule": "",
-   "source_id": "psuconnect",
-   "source_name": "PSU Connect - Jobs",
-   "url": "https://www.psuconnect.in/Jobs/rvnl-recruitment-2026-gm-agm-jgm-civil-posts-in-goa-on-deputation",
-   "vacancy_date": null
-  },
   "529ffdca88a99ab1": {
    "deadline_note": "",
    "first_seen": "2026-12-01",
@@ -1864,26 +1820,6 @@
    "url": "https://www.psuconnect.in/Jobs/ongc-apprentice-recruitment-2026-3-047-vacancies-apply-online-by-20-november",
    "vacancy_date": null
   },
-  "602562e81855e5e9": {
-   "deadline_note": "",
-   "first_seen": "2026-08-21",
-   "group": "Railway PSU",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "RailTel",
-   "post": "Application proforma",
-   "scale": "",
-   "schedule": "",
-   "source_id": "railtel",
-   "source_name": "RailTel",
-   "url": "https://www.railtel.in/images/careers/Proforma.pdf",
-   "vacancy_date": null
-  },
   "604e0b3cabde9365": {
    "deadline_note": "",
    "first_seen": "2026-11-13",
@@ -1936,26 +1872,6 @@
    "url": "https://indianrailways.gov.in/railwayboard/uploads/irpersonel/Vacancy_Circular/2026/V_No_17_2026.pdf",
    "vacancy_date": null
   },
-  "66ab4775b5967404": {
-   "deadline_note": "",
-   "first_seen": "2026-08-21",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "MahaMetro",
-   "post": "View",
-   "scale": "",
-   "schedule": "",
-   "source_id": "mahametro",
-   "source_name": "MahaMetro",
-   "url": "https://www.mahametro.org/pdf/Advt. N_HR_06__2026..pdf",
-   "vacancy_date": null
-  },
   "686c490c2edd40a2": {
    "deadline_note": "",
    "first_seen": "2026-10-09",
@@ -2002,6 +1918,22 @@
    "source_id": "cmrl",
    "source_name": "CMRL (Chennai)",
    "url": "https://chennaimetrorail.org/wp-content/uploads/2026/10/Media-wise-Ridership-details_Apr_2023-to-September_2026.pdf",
+   "vacancy_date": null
+  },
+  "69a83364f1c1c438": {
+   "deadline_note": "",
+   "first_seen": "2026-12-20",
+   "group": "Metro",
+   "issue_date": null,
+   "kind": "change",
+   "last_date": null,
+   "organisation": "BMRCL (Bengaluru)",
+   "post": "Page content changed - no new document link found",
+   "scale": "",
+   "schedule": "",
+   "source_id": "bmrcl",
+   "source_name": "BMRCL (Bengaluru)",
+   "url": "https://english.bmrc.co.in/career/",
    "vacancy_date": null
   },
   "6b38b5b022653f42": {
@@ -3384,26 +3316,6 @@
    "url": "https://www.psuconnect.in/Jobs/fsib-recruits-cmd-for-agriculture-insurance-company-of-india-limited-aicil",
    "vacancy_date": null
   },
-  "ab5dbcc70aa5ccd5": {
-   "deadline_note": "",
-   "first_seen": "2026-08-21",
-   "group": "Cross-check",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "PSU Connect - Jobs",
-   "post": "AI Assets Holding Ltd Invites Applications for Chairman & Managing Director Post",
-   "scale": "",
-   "schedule": "",
-   "source_id": "psuconnect",
-   "source_name": "PSU Connect - Jobs",
-   "url": "https://www.psuconnect.in/Jobs/ai-assets-holding-ltd-invites-applications-for-chairman-managing-director-post",
-   "vacancy_date": null
-  },
   "ab64d5fe32e56531": {
    "deadline_note": "",
    "first_seen": "2026-12-05",
@@ -4492,46 +4404,6 @@
    "url": "https://www.psuconnect.in/Jobs/bel-apprenticeship-recruitment-2026-iti-walk-in-test-stipend-up-to-11-040",
    "vacancy_date": null
   },
-  "da3e92c27a158de9": {
-   "deadline_note": "",
-   "first_seen": "2026-08-21",
-   "group": "Cross-check",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "PSU Connect - Jobs",
-   "post": "Braithwaite Recruitment 2026: 29 Vacancies, Apply by Sept 10",
-   "scale": "",
-   "schedule": "",
-   "source_id": "psuconnect",
-   "source_name": "PSU Connect - Jobs",
-   "url": "https://www.psuconnect.in/Jobs/braithwaite-recruitment-2026-29-vacancies-apply-by-sept-10",
-   "vacancy_date": null
-  },
-  "da751790712cefa0": {
-   "deadline_note": "",
-   "first_seen": "2026-08-21",
-   "group": "Railway PSU",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "RailTel",
-   "post": "DEPUTATION for 1 post of ED/GGM/GM Technical/ RailTel / Western Region/ Mumbai",
-   "scale": "",
-   "schedule": "",
-   "source_id": "railtel",
-   "source_name": "RailTel",
-   "url": "https://www.railtel.in/images/careers/Vacancy notice WR.pdf",
-   "vacancy_date": null
-  },
   "dc3a15f336c46012": {
    "deadline_note": "",
    "first_seen": "2026-12-01",
@@ -4742,26 +4614,6 @@
    "source_id": "cris",
    "source_name": "CRIS",
    "url": "https://cris.org.in/PDF/Project_Officers/Corrigendum and VC52 of 2026.pdf",
-   "vacancy_date": null
-  },
-  "e301e004cfa3c66a": {
-   "deadline_note": "",
-   "first_seen": "2026-08-21",
-   "group": "Railway PSU",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "link_checked": "",
-   "link_dead_since": "",
-   "link_note": "",
-   "link_ok": null,
-   "organisation": "CRIS",
-   "post": "\u0915\u094d\u0930\u093f\u0938 \u0915\u093e\u0930\u094d\u092f\u093e\u0932\u092f, \u0928\u0908 \u0926\u093f\u0932\u094d\u0932\u0940 \u0915\u0947 \u090f\u091a\u0906\u0930\u090f\u092e\u090f\u0938 \u0938\u092e\u0942\u0939 \u092e\u0947\u0902 \u092a\u0930\u093f\u092f\u094b\u091c\u0928\u093e \u0905\u0927\u093f\u0915\u093e\u0930\u0940 \u0915\u0940 \u090f\u0915 \u0930\u093f\u0915\u094d\u0924\u093f",
-   "scale": "",
-   "schedule": "",
-   "source_id": "cris",
-   "source_name": "CRIS",
-   "url": "https://cris.org.in/PDF/Project_Officers/VC 44 of 2026.pdf",
    "vacancy_date": null
   },
   "e31e44dda38e8555": {
@@ -5145,7 +4997,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-19",
+ "last_run": "2026-12-20",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -5175,7 +5027,7 @@
    "docs": [
     "https://www.bmrc.co.in:8282//English/uploads/news/english//FileUploads/71bf3ce3-82fd-4b35-9ed5-acf26a3c9ec8$@!!@$865de2_NewsFiles.pdf"
    ],
-   "text_hash": "53223b2f0104558f0cdb818792a9da1871fd337c"
+   "text_hash": "158a9689322f7d4fcdaad42053d774ade7cd560e"
   },
   "cmrl": {
    "doc_count": 83,
@@ -5940,7 +5792,7 @@
     "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-notification-CGM-GM-RS-10122026.pdf",
     "https://www.gujaratmetrorail.com/wp-content/uploads/Others/Application-Format-GMRC.pdf"
    ],
-   "text_hash": "9ff4ac5d350eeb7aa70a35dbf9e6b6c8ca2df0f8"
+   "text_hash": "d36a9b9b0591b087ebe5e501c2fd9a00be95b137"
   },
   "gride": {
    "doc_count": 4,
@@ -6056,75 +5908,9 @@
    "text_hash": "6d1f389b22d58697b5fded3c06e2b46876192664"
   },
   "kmrcl": {
-   "doc_count": 65,
-   "docs": [
-    "http://kmrc.in/Annual-Procurement-Plan-FY-20.pdf",
-    "http://kmrc.in/admin/uploaded_news/List_of_Items_to_be_procured_during_2018-19.pdf",
-    "https://kmrc.in/admin/uploaded_career/22nd_feb_2019.pdf",
-    "https://kmrc.in/admin/uploaded_career/AAO.pdf",
-    "https://kmrc.in/admin/uploaded_career/ADDITIONAL_GENERAL_MANAGER_(CIVIL)-notification.pdf",
-    "https://kmrc.in/admin/uploaded_career/AGM(Operations_&_Maintenance).pdf",
-    "https://kmrc.in/admin/uploaded_career/AGM_(Civil)_Deputation_18.07.25.pdf",
-    "https://kmrc.in/admin/uploaded_career/AGM_Civil-_Contractual_14.01.25.pdf",
-    "https://kmrc.in/admin/uploaded_career/AGM_Civil_06_7_22.pdf",
-    "https://kmrc.in/admin/uploaded_career/AGM_Civil_16_8_22.pdf",
-    "https://kmrc.in/admin/uploaded_career/AGM_S&T.pdf",
-    "https://kmrc.in/admin/uploaded_career/AGM_S&T_DEP_PDF.pdf",
-    "https://kmrc.in/admin/uploaded_career/AGM_S&T_EXP_PDF.pdf",
-    "https://kmrc.in/admin/uploaded_career/AM_S&T_Notice.pdf",
-    "https://kmrc.in/admin/uploaded_career/Accountant_-exp270324.pdf",
-    "https://kmrc.in/admin/uploaded_career/Advertisement_10.12.2020.pdf",
-    "https://kmrc.in/admin/uploaded_career/Advisor-_Contractual.pdf",
-    "https://kmrc.in/admin/uploaded_career/Advtt_Accounts_Officer_edited.pdf",
-    "https://kmrc.in/admin/uploaded_career/Application_for_CEE_POST_KMRC.pdf",
-    "https://kmrc.in/admin/uploaded_career/Assistant_Personal_Officer.pdf",
-    "https://kmrc.in/admin/uploaded_career/CEST_adv.pdf",
-    "https://kmrc.in/admin/uploaded_career/Contractual_DyCE_Arbn_Civil.pdf",
-    "https://kmrc.in/admin/uploaded_career/DGM_Finance.pdf",
-    "https://kmrc.in/admin/uploaded_career/GENERAL_MANAGER_(CIVIL)-_Expert.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM-Civil_29.11.2024.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM-Finance_Advertisement.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_(Civil)-Deputation_18.07.2025.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_(Finance)-KMRC.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_(Finance)-deputatuion.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_Civil_01.08.22.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_Civil_23.06.22.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_Electrical-_revised.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_Electrical.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_S&T_08.08.2024.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_S&T_DEP_PDF.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_S&T_EXP_PDF.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_S&T_KMRCL.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_ST_DEPUTATION.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_and_AGM_contractual.pdf",
-    "https://kmrc.in/admin/uploaded_career/GM_and_AGM_deputation.pdf",
-    "https://kmrc.in/admin/uploaded_career/GN-Finance_ADV2.pdf",
-    "https://kmrc.in/admin/uploaded_career/Manager_S&T_Deputation.pdf",
-    "https://kmrc.in/admin/uploaded_career/NOTIFICATION_FOR_GM_CIVIL_07052025.pdf",
-    "https://kmrc.in/admin/uploaded_career/NOTIFICATION_GM_ST_CONTRACT.pdf",
-    "https://kmrc.in/admin/uploaded_career/NOTIFICATION_revised.pdf",
-    "https://kmrc.in/admin/uploaded_career/Notice_on_fraud_recruitment_news.pdf",
-    "https://kmrc.in/admin/uploaded_career/SR._ADVISOR_(ARBITRATION).pdf",
-    "https://kmrc.in/admin/uploaded_career/SR._ADVISOR_(SAFETY_AND_PASSENGER_AMENITIES).pdf",
-    "https://kmrc.in/admin/uploaded_career/SSES&T_to_AMII.pdf",
-    "https://kmrc.in/admin/uploaded_career/Sr._Finance_Manage_20.02.2020.pdf",
-    "https://kmrc.in/admin/uploaded_career/VC_KMRCL_Revised.pdf",
-    "https://kmrc.in/admin/uploaded_career/Vacancy_09.05.pdf",
-    "https://kmrc.in/admin/uploaded_career/Vacancy_CS.pdf",
-    "https://kmrc.in/admin/uploaded_career/Vacancy_Noice_CLA.pdf",
-    "https://kmrc.in/admin/uploaded_career/Vacancy_Notice-Law_Exe.pdf",
-    "https://kmrc.in/admin/uploaded_career/Vacancy_Notice_for_Exe_Engg-Civil.pdf",
-    "https://kmrc.in/admin/uploaded_career/Vacancy_Notice_for_GM-Civil.pdf",
-    "https://kmrc.in/admin/uploaded_career/Vacancy_Notice_for_GM-Civil__1_.pdf",
-    "https://kmrc.in/admin/uploaded_career/Vacancy_Notice_for_Manager-Accounts-Exe_Engg-Civil.pdf",
-    "https://kmrc.in/admin/uploaded_career/appointment190224.pdf",
-    "https://kmrc.in/admin/uploaded_career/gm_civil_adv_corrigendum.pdf",
-    "https://kmrc.in/admin/uploaded_career/law_officer_230224.pdf",
-    "https://kmrc.in/admin/uploaded_career/notification_DyCE_Arbn_Civil.pdf",
-    "https://kmrc.in/admin/uploaded_career/notification_for_gm(s&t).pdf",
-    "https://kmrc.in/news_detail.php"
-   ],
-   "text_hash": "8ff235d33d4b8630019da80dbbd77f48f11b84f7"
+   "doc_count": 0,
+   "docs": [],
+   "text_hash": "7891a3ab2175c1dc720f5dda590766bce09ad231"
   },
   "kmrl": {
    "doc_count": 1,
@@ -6732,7 +6518,7 @@
    "text_hash": "758c5fba63010e366692134546e76ae1ffa23788"
   },
   "psuconnect": {
-   "doc_count": 14,
+   "doc_count": 15,
    "docs": [
     "https://www.psuconnect.in/Jobs/bank-of-baroda-invites-applications-for-138-contract-posts/69377",
     "https://www.psuconnect.in/Jobs/bharat-electronics-limited-kotdwar-apprenticeship-2026/69307",
@@ -6741,6 +6527,7 @@
     "https://www.psuconnect.in/Jobs/cwc-managing-director-vacancy-2026-pesb-notice/69573",
     "https://www.psuconnect.in/Jobs/iocl-director-marketing-post-openpesb-invites-applications-for-top-board-role/69570",
     "https://www.psuconnect.in/Jobs/iocl-haldia-apprentice-recruitment-2026-75-seats-apply-by-december-31/69599",
+    "https://www.psuconnect.in/Jobs/mazagon-dock-announces-210-apprentice-vacancies-for-2026-27-batch/69729",
     "https://www.psuconnect.in/Jobs/mcl-director-technical-post-open-pesb-invites-applications/69571",
     "https://www.psuconnect.in/Jobs/nhpc-apprentice-recruitment-2026-136-posts-apply-by-5-jan/69499",
     "https://www.psuconnect.in/Jobs/nmdc-recruitment-2026-200-iti-posts-in-chhattisgarh/69585",
@@ -6749,7 +6536,7 @@
     "https://www.psuconnect.in/Jobs/upsc-advt-15-2026-apply-by-15-jan-2027-8-alc-posts/69352",
     "https://www.psuconnect.in/advertise-with-psuconnect"
    ],
-   "text_hash": "d009d91b3d09781c5db6ba01a4a41b90e597b839"
+   "text_hash": "a0edfec2677dc203493b6f70fc21a14dbe74fcbe"
   },
   "railtel": {
    "doc_count": 518,
