@@ -4997,7 +4997,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-20",
+ "last_run": "2026-12-21",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -5792,7 +5792,7 @@
     "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-notification-CGM-GM-RS-10122026.pdf",
     "https://www.gujaratmetrorail.com/wp-content/uploads/Others/Application-Format-GMRC.pdf"
    ],
-   "text_hash": "d36a9b9b0591b087ebe5e501c2fd9a00be95b137"
+   "text_hash": "f9f46dbc7cd48ab4018ef02edfacc1cdfacdc6df"
   },
   "gride": {
    "doc_count": 4,
@@ -5852,7 +5852,7 @@
     "https://ircon.org/sites/default/files/2026-05/Financial%20Highilghts_0.pdf",
     "https://ircon.org/tender/tender-notice"
    ],
-   "text_hash": "a902ae3dea7ced8fc75f09e66da00a3b00d5e66b"
+   "text_hash": "b2eac8148e97fc1b98f242d7860ba05133e65e27"
   },
   "irctc": {
    "doc_count": 10,
