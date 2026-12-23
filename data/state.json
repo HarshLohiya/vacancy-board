@@ -3264,6 +3264,22 @@
    "url": "https://cris.org.in/PDF/Project_Officers/VC 52 of 2026.pdf",
    "vacancy_date": null
   },
+  "a8abf3559207748c": {
+   "deadline_note": "",
+   "first_seen": "2026-12-23",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "RVNL Invites Deputation Applications for GM / AGM (S&T) in Kolkata",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/rvnl-invites-deputation-applications-for-gm-agm-s-t-in-kolkata/69826",
+   "vacancy_date": null
+  },
   "a942eaa762b8803a": {
    "deadline_note": "",
    "first_seen": "2026-11-13",
@@ -4993,7 +5009,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-22",
+ "last_run": "2026-12-23",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -6584,7 +6600,6 @@
    "docs": [
     "https://www.psuconnect.in/Jobs/bank-of-baroda-invites-applications-for-138-contract-posts/69377",
     "https://www.psuconnect.in/Jobs/bel-recruitment-2026-7-posts-for-ex-servicemen-engineers/69774",
-    "https://www.psuconnect.in/Jobs/bharat-electronics-limited-kotdwar-apprenticeship-2026/69307",
     "https://www.psuconnect.in/Jobs/can-you-get-a-psu-job-without-gate-yes-but-it-depends-on-the-company-what-the-latest-notices-show/69394",
     "https://www.psuconnect.in/Jobs/cpcl-executive-recruitment-cbt-date-10-jan-2027-chennai/69361",
     "https://www.psuconnect.in/Jobs/cwc-managing-director-vacancy-2026-pesb-notice/69573",
@@ -6595,11 +6610,12 @@
     "https://www.psuconnect.in/Jobs/nhpc-apprentice-recruitment-2026-136-posts-apply-by-5-jan/69499",
     "https://www.psuconnect.in/Jobs/nmdc-recruitment-2026-200-iti-posts-in-chhattisgarh/69585",
     "https://www.psuconnect.in/Jobs/nskfdc-md-recruitment-2027-apply-by-january-7/69596",
+    "https://www.psuconnect.in/Jobs/rvnl-invites-deputation-applications-for-gm-agm-s-t-in-kolkata/69826",
     "https://www.psuconnect.in/Jobs/rvnl-recruitment-2026-2-posts-on-deputation/69653",
     "https://www.psuconnect.in/Jobs/upsc-advt-15-2026-apply-by-15-jan-2027-8-alc-posts/69352",
     "https://www.psuconnect.in/advertise-with-psuconnect"
    ],
-   "text_hash": "b4b0c2ffcd0878b5ebd0f7f1ca56f099a8b3f485"
+   "text_hash": "b4145103cb1bf8950963dae1794574e7ef453a9e"
   },
   "railtel": {
    "doc_count": 518,
