@@ -2180,6 +2180,22 @@
    "url": "https://www.psuconnect.in/Jobs/can-you-get-a-psu-job-without-gate-yes-but-it-depends-on-the-company-what-the-latest-notices-show/69394",
    "vacancy_date": null
   },
+  "7998d1561db43e6b": {
+   "deadline_note": "",
+   "first_seen": "2026-12-28",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "RVNL Recruitment 2026: Applications Invited for Three Senior-Level Posts on Deputation",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/rvnl-recruitment-2026-applications-invited-for-three-senior-level-posts-on-deputation/70069",
+   "vacancy_date": null
+  },
   "7a49fe659c63461a": {
    "deadline_note": "",
    "first_seen": "2026-09-23",
@@ -4340,6 +4356,22 @@
    "url": "https://kmrc.in/admin/uploaded_career/GENERAL_MANAGER_(CIVIL)-_Expert.pdf",
    "vacancy_date": null
   },
+  "e0f9758c5b824ac1": {
+   "deadline_note": "",
+   "first_seen": "2026-12-28",
+   "group": "Cross-check",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "PSU Connect - Jobs",
+   "post": "Cochin Shipyard Recruitment 2027: Storekeeper Vacancy, Salary and Last Date",
+   "scale": "",
+   "schedule": "",
+   "source_id": "psuconnect",
+   "source_name": "PSU Connect - Jobs",
+   "url": "https://www.psuconnect.in/Jobs/cochin-shipyard-recruitment-2027-storekeeper-vacancy-salary-and-last-date/70064",
+   "vacancy_date": null
+  },
   "e173ac34afc7886a": {
    "deadline_note": "",
    "first_seen": "2026-09-21",
@@ -4785,7 +4817,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-27",
+ "last_run": "2026-12-28",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -6379,22 +6411,22 @@
    "docs": [
     "https://www.psuconnect.in/Jobs/bank-of-baroda-recruitment-2026-138-contract-posts-last-date-28-december/69957",
     "https://www.psuconnect.in/Jobs/bel-recruitment-2026-7-posts-for-ex-servicemen-engineers/69774",
-    "https://www.psuconnect.in/Jobs/can-you-get-a-psu-job-without-gate-yes-but-it-depends-on-the-company-what-the-latest-notices-show/69394",
+    "https://www.psuconnect.in/Jobs/cochin-shipyard-recruitment-2027-storekeeper-vacancy-salary-and-last-date/70064",
     "https://www.psuconnect.in/Jobs/cwc-managing-director-vacancy-2026-pesb-notice/69573",
     "https://www.psuconnect.in/Jobs/iocl-director-marketing-post-openpesb-invites-applications-for-top-board-role/69570",
     "https://www.psuconnect.in/Jobs/iocl-haldia-apprentice-recruitment-2026-75-seats-apply-by-december-31/69599",
     "https://www.psuconnect.in/Jobs/lic-md-post-last-date-28-dec-private-sector-can-apply/69926",
     "https://www.psuconnect.in/Jobs/mazagon-dock-announces-210-apprentice-vacancies-for-2026-27-batch/69729",
     "https://www.psuconnect.in/Jobs/mcl-director-technical-post-open-pesb-invites-applications/69571",
-    "https://www.psuconnect.in/Jobs/nhpc-apprentice-recruitment-2026-136-posts-apply-by-5-jan/69499",
     "https://www.psuconnect.in/Jobs/nmdc-recruitment-2026-200-iti-posts-in-chhattisgarh/69585",
     "https://www.psuconnect.in/Jobs/northern-railway-declares-part-panel-of-2-902-candidates-for-level-1-posts/70026",
     "https://www.psuconnect.in/Jobs/nskfdc-md-recruitment-2027-apply-by-january-7/69596",
     "https://www.psuconnect.in/Jobs/rvnl-invites-deputation-applications-for-gm-agm-s-t-in-kolkata/69826",
     "https://www.psuconnect.in/Jobs/rvnl-recruitment-2026-2-posts-on-deputation/69653",
+    "https://www.psuconnect.in/Jobs/rvnl-recruitment-2026-applications-invited-for-three-senior-level-posts-on-deputation/70069",
     "https://www.psuconnect.in/advertise-with-psuconnect"
    ],
-   "text_hash": "136c1eb6de041f3ea3d233232641f8861ed48428"
+   "text_hash": "1abb7ac4ad03eb5e1721b02791d03dc62b6fadef"
   },
   "railtel": {
    "doc_count": 518,
