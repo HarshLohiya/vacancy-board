@@ -432,22 +432,6 @@
    "url": "https://www.psuconnect.in/Jobs/nskfdc-md-recruitment-2027-apply-by-january-7/69596",
    "vacancy_date": null
   },
-  "1487bb2dd3e35d61": {
-   "deadline_note": "",
-   "first_seen": "2026-09-02",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "organisation": "KMRCL (Kolkata)",
-   "post": "notification_for_gm(s&t).pdf",
-   "scale": "",
-   "schedule": "",
-   "source_id": "kmrcl",
-   "source_name": "KMRCL (Kolkata)",
-   "url": "https://kmrc.in/admin/uploaded_career/notification_for_gm(s&t).pdf",
-   "vacancy_date": null
-  },
   "14cfd055abecd711": {
    "deadline_note": "",
    "first_seen": "2026-11-26",
@@ -782,22 +766,6 @@
    "source_id": "rb_home",
    "source_name": "Railway Board",
    "url": "https://indianrailways.gov.in/public/cms/downloadCommonCmsDocMst/1495/16OCT2026-1.pdf",
-   "vacancy_date": null
-  },
-  "28df0197f24e6ffa": {
-   "deadline_note": "",
-   "first_seen": "2026-09-02",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "organisation": "KMRCL (Kolkata)",
-   "post": "GM_(Finance)-KMRC.pdf",
-   "scale": "",
-   "schedule": "",
-   "source_id": "kmrcl",
-   "source_name": "KMRCL (Kolkata)",
-   "url": "https://kmrc.in/admin/uploaded_career/GM_(Finance)-KMRC.pdf",
    "vacancy_date": null
   },
   "2c15f903e4dcf79c": {
@@ -1486,22 +1454,6 @@
    "source_id": "gmrc",
    "source_name": "GMRC (Ahmedabad, Surat)",
    "url": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/09/Recruitment-notification-of-Civil-Posts-19.9.2026.pdf",
-   "vacancy_date": null
-  },
-  "53bf3a519c20c492": {
-   "deadline_note": "",
-   "first_seen": "2026-09-02",
-   "group": "Cross-check",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "organisation": "PSU Connect - Jobs",
-   "post": "MECL Opens Doors for Engineering Graduates \u2013 Limited E-1 Posts Available",
-   "scale": "",
-   "schedule": "",
-   "source_id": "psuconnect",
-   "source_name": "PSU Connect - Jobs",
-   "url": "https://www.psuconnect.in/Jobs/mecl-opens-doors-for-engineering-graduates-limited-e-1-posts-available",
    "vacancy_date": null
   },
   "545d725483829d34": {
@@ -2242,6 +2194,22 @@
    "source_id": "mahametro",
    "source_name": "MahaMetro",
    "url": "https://www.mahametro.org/pdf/Advt_DRSS-OP_DSOP.pdf",
+   "vacancy_date": null
+  },
+  "7e9c23c980ee489c": {
+   "deadline_note": "",
+   "first_seen": "2027-01-01",
+   "group": "Railway PSU",
+   "issue_date": null,
+   "kind": "document",
+   "last_date": null,
+   "organisation": "CRIS",
+   "post": "\u0915\u094d\u0930\u093f\u0938, \u0928\u0908 \u0926\u093f\u0932\u094d\u0932\u0940 \u092e\u0947\u0902 \u0938\u0939\u093e\u092f\u0915 \u092a\u094d\u0930\u092c\u0902\u0927\u0915/\u0908\u092a\u0940\u090f\u0938 \u0915\u0947 \u090f\u0915 \u092a\u0926 \u0915\u0940 \u0930\u093f\u0915\u094d\u0924\u093f \u092a\u094d\u0930\u0924\u093f\u0928\u093f\u092f\u0941\u0915\u094d\u0924\u093f \u0915\u0947 \u0906\u0927\u093e\u0930 \u092a\u0930 \u0939\u0948\u0964",
+   "scale": "",
+   "schedule": "",
+   "source_id": "cris",
+   "source_name": "CRIS",
+   "url": "https://cris.org.in/PDF/Non_Gazetted/Vacancy notice AM_EPS.pdf",
    "vacancy_date": null
   },
   "80735c43325fea2b": {
@@ -4504,22 +4472,6 @@
    "url": "https://cris.org.in/PDF/Non_Gazetted/Document FOIS_merged.pdf",
    "vacancy_date": null
   },
-  "f2122746e1df3665": {
-   "deadline_note": "",
-   "first_seen": "2026-09-02",
-   "group": "Metro",
-   "issue_date": null,
-   "kind": "document",
-   "last_date": null,
-   "organisation": "KMRCL (Kolkata)",
-   "post": "GM_(Finance)-deputatuion.pdf",
-   "scale": "",
-   "schedule": "",
-   "source_id": "kmrcl",
-   "source_name": "KMRCL (Kolkata)",
-   "url": "https://kmrc.in/admin/uploaded_career/GM_(Finance)-deputatuion.pdf",
-   "vacancy_date": null
-  },
   "f22d13fa8e4dbb11": {
    "deadline_note": "",
    "first_seen": "2026-11-20",
@@ -4713,7 +4665,7 @@
    "vacancy_date": null
   }
  },
- "last_run": "2026-12-31",
+ "last_run": "2027-01-01",
  "pages": {
   "bbj": {
    "doc_count": 17,
@@ -4842,7 +4794,7 @@
    "text_hash": "b51d535da3c9508c36e4c2b449567a83de512479"
   },
   "cris": {
-   "doc_count": 372,
+   "doc_count": 373,
    "docs": [
     "https://cris.org.in/PDF/Contact details of CRIS Officials (as on 12.06.26).pdf",
     "https://cris.org.in/PDF/Gazetted/170.pdf",
@@ -4933,6 +4885,7 @@
     "https://cris.org.in/PDF/Non_Gazetted/Vacancy Notice 35 of 2025.pdf",
     "https://cris.org.in/PDF/Non_Gazetted/Vacancy Notice AM WGPS.pdf",
     "https://cris.org.in/PDF/Non_Gazetted/Vacancy Notice No 41-2025.pdf",
+    "https://cris.org.in/PDF/Non_Gazetted/Vacancy notice AM_EPS.pdf",
     "https://cris.org.in/PDF/Non_Gazetted/Vacancy notification no 27 of 2023_2 CRIS-2-5.pdf",
     "https://cris.org.in/PDF/Non_Gazetted/Vacany Notice 37 of 25_AM-WGPS.pdf",
     "https://cris.org.in/PDF/Non_Gazetted/Van No 39 of 25_ AM_AIMS_Mumbai.pdf",
@@ -5217,7 +5170,7 @@
     "https://cris.org.in/PDF/Software_Professionals/Seventh list of JEE for publishing on CRIS website.pdf",
     "https://cris.org.in/loadpage?page=indexcareer"
    ],
-   "text_hash": "71f0238627c1c8257f571cc8b0e0f2dcf7a3aa11"
+   "text_hash": "146818b443467de5150eb78888806c91c03780f6"
   },
   "dfccil": {
    "doc_count": 28,
